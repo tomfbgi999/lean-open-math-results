@@ -1,4 +1,9 @@
-# MO 278606 Lean audit
+# Lean open mathematics results
+
+- [MO 278606: torus plane sections](#mo-278606-lean-audit).
+- [MO 283819: a reversible cellular automaton with an irrational growth exponent](mo-283819/README.md). This refutes the easier conjecture under its two displayed growth-comparison inequalities, not the general classification.
+
+## MO 278606 Lean audit
 
 The final theorem is `TorusSections.no_torus_of_revolution_section_map`
 in `TorusSections.lean`. Its model and specialization to the question are
