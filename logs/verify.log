@@ -1,0 +1,6 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Mathlib commit 0df444a360eaa60ab8c11dca51a86af692955474
+'TorusSections.no_section_preserving_sphere_map' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusSections.periodic_coordinate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusSections.isothermal_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TorusSections.no_torus_of_revolution_section_map' depends on axioms: [propext, Classical.choice, Quot.sound]
