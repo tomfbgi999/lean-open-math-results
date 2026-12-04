@@ -1,0 +1,32 @@
+# MO 278606 Lean audit
+
+The final theorem is `TorusSections.no_torus_of_revolution_section_map`
+in `TorusSections.lean`. Its model and specialization to the question are
+explained in `Proof.md`.
+
+The exact dependency is
+[mathlib4 at 0df444a360eaa60ab8c11dca51a86af692955474](https://github.com/leanprover-community/mathlib4/tree/0df444a360eaa60ab8c11dca51a86af692955474).
+Use Lean 4.33.1 (compiler commit `819816b2e0a3bf405af45ae5c7af2491d8f5bee6`)
+as pinned in `lean-toolchain`.
+
+Use an existing checkout of that exact Mathlib commit with its dependencies and
+corresponding Mathlib objects installed, or initialize one by running the
+following from this archive's top-level directory:
+
+```sh
+git clone https://github.com/leanprover-community/mathlib4.git .deps/mathlib
+git -C .deps/mathlib checkout --detach 0df444a360eaa60ab8c11dca51a86af692955474
+(cd .deps/mathlib && lake exe cache get)
+```
+
+Audit and recompile from this directory:
+
+```sh
+sha256sum -c SHA256SUMS
+./verify.sh
+```
+
+`MATHLIB_DIR` may point to an existing checkout and `LEAN_BIN` to the directory
+containing Lean and Lake. The script checks both pinned revisions and builds the
+three exact source files using `lake env lean` in a fresh temporary output
+directory. The retained run appears in `logs/verify.log`.
