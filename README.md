@@ -3,6 +3,9 @@
 - [MO 278606: torus plane sections](#mo-278606-lean-audit).
 - [MO 283819: a reversible cellular automaton with an irrational growth exponent](mo-283819/README.md). This refutes the easier conjecture under its two displayed growth-comparison inequalities, not the general classification.
 
+- [MO 277808: a chordal-graph counterexample at k = 2](mo-277808/README.md).
+- [MO 432337: explicit monomial symmetric expansion for every n](mo-432337/README.md).
+
 ## MO 278606 Lean audit
 
 The final theorem is `TorusSections.no_torus_of_revolution_section_map`
