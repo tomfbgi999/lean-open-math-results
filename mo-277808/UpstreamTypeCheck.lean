@@ -1,4 +1,4 @@
-import MO277808
+import Threshold
 
 /-!
 Definitions of `Chordal` and `goodCount` from the statement on the upstream
@@ -28,6 +28,13 @@ theorem counterexample_at_two :
         ε * (n : ℝ) ≤ (goodCount G 2 : ℝ)) :=
   MO277808.noConstantAtTwo
 
+theorem exact_uniform_cutoff (k : ℕ) :
+    (∃ ε : ℝ, 0 < ε ∧
+      ∀ (n : ℕ) (G : SimpleGraph (Fin n)), Chordal G →
+        ε * (n : ℝ) ≤ (goodCount G k : ℝ)) ↔ 3 ≤ k :=
+  MO277808.uniform_iff k
+
+#print axioms exact_uniform_cutoff
 #print axioms exact_upstream_target
 #print axioms counterexample_at_two
 

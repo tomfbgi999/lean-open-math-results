@@ -18,6 +18,7 @@ lake env bash -c '
   export LEAN_PATH="$2${LEAN_PATH:+:$LEAN_PATH}"
   flags=(-DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true)
   lean "${flags[@]}" --root="$1" -o "$2/MO277808.olean" "$1/MO277808.lean"
+  lean "${flags[@]}" --root="$1" -o "$2/Threshold.olean" "$1/Threshold.lean"
   lean "${flags[@]}" --root="$1" -o "$2/UpstreamTypeCheck.olean" "$1/UpstreamTypeCheck.lean"
-  leanchecker --verbose MO277808 UpstreamTypeCheck
+  leanchecker --verbose MO277808 Threshold UpstreamTypeCheck
 ' _ "$root" "$build"
