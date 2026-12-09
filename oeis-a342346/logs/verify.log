@@ -1,0 +1,8 @@
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'A342346.step_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A342346.witness_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A342346.witness_smaller' depends on axioms: [propext]
+'A342346.step8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A342346.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying A342346

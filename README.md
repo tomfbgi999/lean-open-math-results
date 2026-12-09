@@ -6,6 +6,9 @@
 - [MO 277808: the chordal-graph threshold is exactly k = 3](mo-277808/README.md).
 - [MO 432337: explicit monomial symmetric expansion for every n](mo-432337/README.md).
 
+- [OEIS A342346: digit-multiplicity palindrome conjecture refuted](oeis-a342346/README.md).
+- [OEIS A342347: digit-multiplicity palindrome conjecture refuted](oeis-a342347/README.md).
+
 ## MO 278606 Lean audit
 
 The final theorem is `TorusSections.no_torus_of_revolution_section_map`
