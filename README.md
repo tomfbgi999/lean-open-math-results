@@ -9,6 +9,8 @@
 - [OEIS A342346: digit-multiplicity palindrome conjecture refuted](oeis-a342346/README.md).
 - [OEIS A342347: digit-multiplicity palindrome conjecture refuted](oeis-a342347/README.md).
 
+- [OEIS A356187: the separate minus-one conjecture fails at n = 13](oeis-a356187-minus/README.md).
+
 ## MO 278606 Lean audit
 
 The final theorem is `TorusSections.no_torus_of_revolution_section_map`
