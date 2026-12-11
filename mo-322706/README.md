@@ -18,3 +18,12 @@ a built Mathlib checkout at `0df444a360eaa60ab8c11dca51a86af692955474` with the 
 sha256sum -c SHA256SUMS
 bash verify.sh /path/to/mathlib
 ```
+
+## Registry statement diagnostic
+
+`PinnedTarget.pinned_type_at_small_universe_false` gives a checked
+countermodel to the registered type at one concrete choice of its
+independent target universes. [Proof.md](Proof.md#checked-countermodel-for-the-registry-specialization-at-small-universes)
+explains why this does not refute the original MathOverflow statement.
+It is recorded as a statement discrepancy, not as a solution of a
+faithfully registered problem.

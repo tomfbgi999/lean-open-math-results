@@ -4,3 +4,7 @@ Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c
 replaying AbsoluteCartesian
 'RegisteredAtTypeUniverse.main' depends on axioms: [propext, Classical.choice, Quot.sound]
 replaying RegisteredAtTypeUniverse
+'UniverseDiagnostic.registered_small_universe_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying UniverseDiagnostic
+'PinnedTarget.pinned_type_at_small_universe_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PinnedTarget

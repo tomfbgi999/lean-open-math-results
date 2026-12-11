@@ -13,9 +13,10 @@ printf '%s\n' "$version"
 lake env bash -c '
   set -euo pipefail
   export LEAN_PATH="$2${LEAN_PATH:+:$LEAN_PATH}"
-  for module in AbsoluteCartesian RegisteredAtTypeUniverse; do
+  for module in AbsoluteCartesian RegisteredAtTypeUniverse UniverseDiagnostic PinnedTarget; do
+    source=$1
     lean -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true \
-      --root="$1" -o "$2/$module.olean" "$1/$module.lean"
+      --root="$source" -o "$2/$module.olean" "$source/$module.lean"
     leanchecker --verbose "$module"
   done
 ' _ "$root" "$build"

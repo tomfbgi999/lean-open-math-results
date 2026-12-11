@@ -84,3 +84,40 @@ parameters. The ordinary proof applies when this assumption can be
 instantiated with the needed Set-valued functors. The additional Lean
 file checks the specialization `v' = v, u' = v + 1` explicitly.
 It is not a proof of the full registered universe-polymorphic type.
+
+### Checked countermodel for the registry specialization at small universes
+
+At the concrete universe arguments `w = 0, v = 1, u = 2, v' = 0, u' = 0`,
+the registered type is false. This does **not** contradict the positive
+answer for genuine absoluteness in the original question.
+
+Here is why the restriction matters. Let C be Type₁ and let D be any
+category whose objects and morphisms belong to Type₀. Write M for the
+small set of all morphisms of D with endpoints included. For any parallel
+maps p, q : A → B in C and functor F : C → D, consider maps
+eᵢ : A → A × P(M) given by x ↦ (x,i), using universe lifting to form
+the product. The function sending i to F(eᵢ) with its endpoints cannot
+be injective by Cantor's theorem. Choose i ≠ j with equal images.
+Postcompose eᵢ and eⱼ by a function acting as p on slice i and as q on
+slice j. Functoriality implies F(p) = F(q). In particular every map
+between nonempty types becomes an isomorphism under F, since there is
+a reverse map and all parallel maps have equal images.
+
+Use the walking parallel pair as (K). Let (f) be the identity and
+a swap on a three-element set (A), with one fixed point. Let (g)
+be the two identity maps on a one-point set, and use the unique
+transformation (f	o g). Its squares are pullbacks since the horizontal
+maps are isomorphisms. The equalizer of the two arrows of (f) is the
+one-point fixed set. The cone legs at the source vertex become
+isomorphisms in every smaller (D), so their image cones limit the two
+parallel-pair diagrams there. Nevertheless the original square at that
+vertex has the inclusion of the fixed set into (A) on top and the
+identity of the one-point set below. It is not a pullback: otherwise
+the identity of (A) would factor through the fixed-point inclusion.
+This is the countermodel formalized in `UniverseDiagnostic.lean`.
+
+`PinnedTarget.lean` restates the type of the pinned statement as a
+proposition, without the upstream proof hole. It uses the current
+`Cone.postcompose` spelling of the deprecated definitional alias
+`Cones.postcompose`. The specialization is definitionally equal to
+the type used by the countermodel, and its negation is kernel-checked.
