@@ -16,5 +16,7 @@ lake env bash -c '
   echo "Clean build with autoImplicit=false, relaxedAutoImplicit=false and warningAsError=true"
   lean -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true --root="$1" -o "$2/Classification.olean" "$1/Classification.lean"
   leanchecker --verbose Classification
+  lean -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true --root="$1" -o "$2/Extras.olean" "$1/Extras.lean"
+  leanchecker --verbose Extras
   echo "leanchecker exit 0"
 ' _ "$root" "$out"
