@@ -1,0 +1,11 @@
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Clean build with autoImplicit=false, relaxedAutoImplicit=false and warningAsError=true
+'MO254698.orbit_eq_group_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO254698.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO254698.exactly_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO254698.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO254698.every_point_has_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO254698.distinct_representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Orbits
+leanchecker exit 0
