@@ -1,0 +1,8 @@
+Mathlib 0df444a360eaa60ab8c11dca51a86af692955474
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Clean build with autoImplicit=false, relaxedAutoImplicit=false and warningAsError=true
+'LocalClassification.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalClassification.classificationSixEdges' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalClassification.prCharacterization' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Classification
+leanchecker exit 0
